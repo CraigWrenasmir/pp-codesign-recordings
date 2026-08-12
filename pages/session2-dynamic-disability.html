@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Session 2 redesign — autism as a dynamic disability</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #faf8f5; --card: #ffffff; --ink: #26222c; --ink2: #6b6377;
+  --line: #e5dfe9; --accent: #7b2795; --accent-wash: #f4e8f8;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #191521; --card: #221c2c; --ink: #f0ecf4; --ink2: #b3aabf;
+          --line: #383044; --accent: #cf8ee2; --accent-wash: #33203c; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.6 ui-sans-serif, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 36px 20px 80px; }
+a { color: var(--accent); }
+h1 { font-size: 1.9rem; line-height: 1.2; letter-spacing: -.015em; margin: 0 0 10px; text-wrap: balance; }
+.lede { color: var(--ink2); margin: 0 0 30px; max-width: 58ch; }
+.group { font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); margin: 34px 0 12px; }
+.cards { display: grid; gap: 12px; }
+.card { display: block; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px;
+  padding: 18px 20px; text-decoration: none; color: inherit;
+  box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 18px rgba(0,0,0,.04); }
+.card:hover { border-color: var(--accent); }
+.card b { display: block; font-size: 1.08rem; margin-bottom: 3px; }
+.card small { color: var(--ink2); display: block; }
+.card .meta { margin-top: 8px; font-size: .8rem; color: var(--ink2); }
+.back { display: inline-block; margin-bottom: 22px; font-weight: 600; text-decoration: none; }
+.pagemeta { color: var(--ink2); font-size: .9rem; margin: 0 0 26px; }
+article h1 { font-size: 1.7rem; }
+article h2 { font-size: 1.25rem; margin: 34px 0 8px; letter-spacing: -.01em; }
+article h3 { font-size: 1.05rem; margin: 24px 0 6px; }
+article ul, article ol { padding-left: 24px; }
+article li { margin: 5px 0; }
+details.transcript { margin-top: 44px; border: 1.5px solid var(--line); border-radius: 14px;
+  background: var(--card); padding: 4px 20px 8px; }
+details.transcript summary { cursor: pointer; font-weight: 700; padding: 14px 0; }
+details.transcript p { color: var(--ink2); font-size: .92rem; margin: 10px 0; }
+.note { background: var(--accent-wash); border: 1px solid var(--accent); border-radius: 12px;
+  padding: 12px 16px; font-size: .9rem; margin: 26px 0 0; }
+footer { margin-top: 56px; color: var(--ink2); font-size: .8rem; }
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">&larr; All recordings</a>
+<h1>Session 2 redesign — autism as a dynamic disability</h1>
+<p class="pagemeta">Recording: Griffith University - South Bank.m4a · 11 Aug 2026 · 35 min</p>
+<article>
+
+<p>This is a recording of a small-group working session, not a venue
+visit. A group of Positive Partnerships colleagues (roughly four to six
+voices are distinguishable) sits around a table workshopping the content
+of “session two” of a one-day parent/carer workshop — the session on
+autism as a dynamic disability. The recording captures the middle of a
+longer co-design day: there are references to “yesterday” and to another
+group working in parallel on the same or similar sessions, and at the
+very end someone asks “are they recording?” about the other group. The
+phone recording is muffled in places and the transcript has heavy
+repetition artefacts, so some exchanges below are reconstructed from
+context; genuinely uncertain points are flagged.</p>
+<h2 id="framing-the-task-what-session-two-has-to-achieve">Framing the
+task: what session two has to achieve</h2>
+<p>The session opens with someone reading the session description aloud.
+The session is designed to support parents to understand autism as a
+dynamic disability — how support needs, strengths and capacity fluctuate
+across contexts and over time. It also explores autistic responses to
+stress, overwhelm and unmet needs, and the factors that influence these
+(the transcript garbles this line, but regulation is clearly part of
+it). Discussions and activities are meant to build practical strategies
+for supporting the wellbeing, capacity and needs of autistic people, and
+the session as a whole “encourages curiosity over judgement,” supporting
+families to consider what may be happening underneath behaviour. A
+related offering (the transcript says “the workforce,” probably the
+professional-learning workshop) goes into more detail on mental health
+and risk and protective factors.</p>
+<p>The group agrees on the structure and the brief: the first two
+sections of the session carry the foundational knowledge — dynamic
+disability and fluctuating capacity is named explicitly as “the
+foundation we need to get across” — and the third section is the
+practical strategies parents can actually use. Their design task for
+this sitting is to fill the activity slots: they have time for either
+two short discussion prompts or one longer activity.</p>
+<h2 id="why-facilitators-skip-this-content-and-how-they-decide">Why
+facilitators skip this content, and how they decide</h2>
+<p>Before designing anything new, the group probes an admission made
+earlier: some facilitators don’t spend much time on this session and
+“skip through a lot of stuff.” One facilitator explains the reasoning —
+you check in with participants at the start of a session about what
+challenges they’re facing, and then make a clinical judgement about what
+will be most useful for the people actually in the room, sometimes
+skipping content accordingly. The group accepts this but notes you still
+need something well-prepared in case participants are struggling in
+exactly this area. One participant adds that in their experience this is
+a very popular topic, referencing having attended workshops on Dr Ross
+Greene’s CPS (Collaborative &amp; Proactive Solutions) model, which they
+see as reflecting the same ideas of unmet needs and fluctuating
+capacity.</p>
+<h2 id="spoon-theory-the-anchor-activity">Spoon theory: the anchor
+activity</h2>
+<p>The bulk of the conversation is an enthusiastic, detailed discussion
+of the existing spoon theory activity and its variations. In the
+activity, parents stand up holding spoons while a facilitator talks
+through a scenario of a student’s morning getting ready for school;
+every time something in the story costs the child energy, the parent
+gives up a spoon, and when they run out of spoons they sit down. Some
+events in the story give a spoon back, so parents physically experience
+fluctuating capacity as it relates to their own child, followed by a
+reflection discussion about what strategies people in the room already
+use.</p>
+<p>Someone gives the group the background: spoon theory originated with
+a person with a chronic illness who used it as a visual metaphor for
+daily energy — every task, even one that looks simple to others like
+brushing your teeth, costs a spoon, like a battery draining. One
+participant (who appears to speak from lived autistic experience)
+prefers the “fork” variant: rather than spending energy, every
+dysregulating event — a loud unexpected noise, for instance — is like
+being stuck with a fork, and “there’s only so many times you can be
+stuck with a fork before you get very upset.” Someone jokes about
+chopsticks too (“you can’t pick anything up — if you can’t get the food
+in your mouth, you’re going to get upset”). The point made is that these
+are the same visual metaphor viewed differently, and the group also
+compares it to “bucket theory.”</p>
+<p>Two qualities of spoon theory get repeated emphasis. First, it
+separates capacity from behaviour and from blame — it gives families a
+non-judgemental language (“I don’t have spoons”) and directly counters
+internalised ableism, the “but I should be able to” voice, which one
+participant says is especially powerful for teenagers. Second, it’s
+universal: everyone has an energy budget, autistic or not, which makes
+it accessible and also opens the door to parents applying it to
+themselves.</p>
+<h2 id="the-spoon-tracking-graph-loved-but-supplementary">The
+spoon-tracking graph: loved, but supplementary</h2>
+<p>A participant describes a mapping/tracking extension: sit down with a
+young person and graph their spoons across a day — start with, say, 10,
+plot the morning routine, and watch the decline. Seeing on paper that
+“my child is out of spoons before I even get them in the car” lets a
+parent intervene deliberately — regulate in the car so the school
+transition doesn’t land on an empty tank, or restructure an overloaded
+morning (lunch and school bag packed the night before). It links back to
+the “noticing/awareness stage” from yesterday’s content, surfaces which
+parts of the day to work on, validates the young person’s experience
+(“no wonder — look at this”), and works especially well with teenagers
+and that internalised-ableism dynamic.</p>
+<p>The group loves it but agrees it doesn’t belong inside the workshop —
+it would take too long. The proposal, which lands well, is to keep a
+spoons activity in the workshop and offer the tracking sheet as a
+supplementary resource, possibly with a brief ten-minute webinar on how
+to use it with a teenager. One participant notes it’s currently only
+done in the two-day program (the transcript’s “two-a-day pericode” is
+garbled, but this is almost certainly the two-day parent/carer workshop)
+and that when it’s set up well it is always very well received, because
+parents can step back and consider the whole day.</p>
+<h2
+id="extending-the-scenario-after-school-and-talking-to-schools">Extending
+the scenario: after school, and talking to schools</h2>
+<p>The group notices a gap in the current scenario: it only covers what
+happens before the child gets to school, leaving school itself as an
+unexamined black box. Since parents generally already understand school
+is hard, the more valuable addition may be the after-school period — the
+post-school depletion that parents observe but don’t always understand.
+A participant who works across schools (they mention working with five
+different schools, teachers and students as their main job) stresses the
+communication angle: schools don’t know what happened before a child
+arrived, and one more small demand can be “the last straw.” They imagine
+parent–school communication conducted in spoon language — “we’re down to
+three spoons” — and note it also reframes school non-attendance: “we ran
+out of spoons so we couldn’t make it, but we’ll try another time — what
+can school do to help?” Some teachers already do morning check-ins (“are
+you happy? how do you feel?”), but the group notes those can be
+superficial. There’s also a suggestion to pause the scenario at several
+points and check in with the audience, and a garbled but recognisable
+point about visual weekly schedules helping explain why a child ends up
+“lying on the floor in your office.”</p>
+<h2 id="parents-own-spoons-and-cultural-expectations">Parents’ own
+spoons, and cultural expectations</h2>
+<p>The conversation turns reflective. One suggestion is to have parents
+map their own after-work routine — you had a meal planned but have no
+spoons to cook, so you get pizza; as adults we quietly make those
+accommodations for ourselves while holding our children to rigid routine
+expectations. The reframe offered: what choices can we provide our
+children, the way we allow them for ourselves? Spoon theory becomes a
+self-compassion tool too — parents realising “I have spoons too,”
+accepting that a child having a hard time is also giving them a hard
+time, and asking “what’s a lower-spoon-cost way to still get my family
+fed?” Someone quotes the line “true self-care is not a bubble bath —
+true self-care is having capacity at the end of the day.”</p>
+<p>One participant brings a cultural lens, speaking from Japanese
+experience: in Japan school attendance is close to non-negotiable and
+the concept of rest days or flexible attendance doesn’t culturally exist
+— even taking a coffee break during training had to be explicitly
+modelled (“this is not Japan, this is Australia, you’re allowed to go
+and get a coffee”). Their point is that for some families these ideas
+need to be made really explicit, because cultural expectations are an
+extra layer of pressure — and the group notes cultural expectations
+contributing to pressure is actually listed among the session’s learning
+outcomes. Others add this happens within individual families too,
+regardless of culture, where strict upbringing sets the template. The
+universality of spoon theory is suggested as the way in: it applies to
+the parents themselves, not just their autistic child.</p>
+<h2 id="the-reflection-worksheet-trialled-with-teachers-and-parents">The
+reflection worksheet trialled with teachers and parents</h2>
+<p>One participant describes an activity they trialled in professional
+learning and then with parents — designed by the neurodivergent scholars
+featured on the website. After the spoon story and activity, teachers
+wrote reflections along the lines of: how I’ve spent spoons today, how
+I’ve got spoons back today, things I need to save spoons for, and ideas
+for giving spoons back to my students. The teachers loved it (“teachers
+are so low [on spoons]”). With parents it was run later in the day as a
+self-focused reflection. The group discusses where it fits and lands on
+offering it as a supplementary activity or take-home worksheet parents
+can work through themselves “if they have capacity.” There’s a brief
+clarifying tangent about the difference between “tools” and “resources”
+in the session materials — resources being external supports and
+services such as the National Autism Strategy and links to mental health
+supports, tools being things participants actively use.</p>
+<h2 id="behaviour-vs-judgement-compress-it-onto-a-slide">Behaviour vs
+judgement: compress it onto a slide</h2>
+<p>The group also discusses an existing “behaviour versus judgement”
+activity (distinguishing observed behaviour from judgemental
+interpretation — some transcript lines are garbled here). The consensus
+is that as a table activity it takes too long, but it produces “so many
+light-bulb moments,” so rather than cut it they’ll compress it: a quick,
+roughly two-minute slide-based version where words pop up on screen,
+used to set up the perspective shift into curiosity-over-judgement, with
+a facilitator note preserved saying it’s a deliberate quick set-up and
+genuinely a light-bulb moment for many people. Mid-discussion they
+realise part of what they were looking at belongs to session one, not
+session two — “it is confusing” — but the compressed-slide idea stands.
+There’s a passing thought about reworking the activity’s examples, and
+about whether a version could serve a different session (communication),
+left unresolved.</p>
+<h2 id="practical-clarifications-and-next-steps">Practical
+clarifications and next steps</h2>
+<p>Two logistics questions get answered along the way. On registration
+for the one-day parent/carer workshops: the intention is to run and
+advertise a primary-schools version and a secondary-schools version
+separately, rather than splitting a mixed registration on the day —
+though someone wryly notes how it works out in practice “is a whole
+other story.” That’s why the spoon scenario needs differentiated primary
+and secondary versions. And school transition is confirmed as belonging
+to another session (“it’s in the folder”), so this group doesn’t need to
+cover it.</p>
+<p>The session ends with the group turning to production: they agree
+spoon theory stays and belongs in this session, pull up the activity
+template (with the existing scenarios for reference), and set the goal
+of drafting a new differentiated scenario then and there — including
+someone asking to add a column to the template. Someone volunteers to
+check with the other working group about whether they’re also doing
+session two and what they’re planning, to avoid duplication. The
+recording trails off as they move to the template/website on screen.</p>
+<h2 id="decisions-and-follow-ups">Decisions and follow-ups</h2>
+<ul>
+<li>Session two’s activity budget is two short discussion prompts or one
+longer activity; sections one and two carry foundational knowledge
+(dynamic disability, fluctuating capacity), section three carries
+practical strategies.</li>
+<li>The spoon theory activity stays in session two as the anchor
+activity.</li>
+<li>Write new spoon-scenario versions differentiated for primary and
+secondary audiences (started in this sitting using the activity
+template); consider extending the scenario beyond the morning to include
+after-school depletion, and possibly pausing at points for audience
+check-ins.</li>
+<li>The spoon-tracking graph/sheet becomes a supplementary resource
+rather than a workshop activity — possibly supported by a short (~10
+minute) webinar on using it with teenagers.</li>
+<li>The neurodivergent-scholar-designed spoon reflection worksheet
+(spent/regained/saving-for/giving-back) becomes a
+supplementary/take-home activity.</li>
+<li>Convert the behaviour-vs-judgement table activity into a ~2-minute
+slide with words popping up, keeping a facilitator note that it’s a
+quick set-up and a reliable light-bulb moment; possibly rework its
+examples.</li>
+<li>One-day workshops will be advertised and run separately for primary
+and secondary parent/carer audiences.</li>
+<li>School transition content is out of scope here — it lives in another
+session.</li>
+<li>Follow-up: ask the other working group what they’re planning (and
+whether they’re also on session two) to avoid duplication.</li>
+<li>Open questions: whether the behaviour-vs-judgement activity could be
+reworked for the communication session; exactly how the after-school
+extension of the scenario is worded; and how the cultural-expectations
+layer gets made explicit in the materials.</li>
+</ul>
+
+</article>
+<details class="transcript"><summary>Full transcript (unedited Whisper output)</summary>
+<p>Is it helpful for me to read out the session for this?</p>
+<p>So it&#x27;s to support parents to understand autism as a dynamic disability, including how support</p>
+<p>needs, strengths, and capacity may fluctuate across contexts and around time.</p>
+<p>The session also explores autistic responses to stress, overwhelm, and unmet needs, as</p>
+<p>well as the factors that include these, regulation, and quality.</p>
+<p>Discussion and action plus work on practical deception strategies for supporting the well-being,</p>
+<p>capacity, and needs of autistic people.</p>
+<p>The session encourages curiosity over judgement and supports families to consider what may</p>
+<p>be happening and need of behaviour.</p>
+<p>The workforce provides more detail and information about mental health, risk, and protective</p>
+<p>factors we have there.</p>
+<p>So, in terms of what we need for this session, we need either two short discussions or one</p>
+<p>longer activity.</p>
+<p>Can I just come back for that purpose?</p>
+<p>Can we just highlight what we need for?</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Just to make sure that that&#x27;s it.</p>
+<p>Understanding dynamic disability and how supporting strengths and capacity may fluctuate.</p>
+<p>So it&#x27;s dynamic and fluctuating capacity is the foundation that we need to get across.</p>
+<p>And then, from that, we&#x27;ve been there also discussing the impact on realisation will be.</p>
+<p>But the foundational concept is the dynamic disability and cultural capacity.</p>
+<p>Is that how everyone&#x27;s understanding that?</p>
+<p>Because the activity focuses on practical strategies and supporting them.</p>
+<p>Yeah.</p>
+<p>I&#x27;m sorry, I&#x27;m doing second one.</p>
+<p>I feel like the foundational concept is well understood.</p>
+<p>Yes, which hopefully will happen through, you know, setting up the reception.</p>
+<p>And then it leads into either discussions or an activity.</p>
+<p>Actually, that&#x27;s a really good idea.</p>
+<p>Does anyone else want to take a photo?</p>
+<p>Yeah.</p>
+<p>I think so.</p>
+<p>I think so.</p>
+<p>I think so.</p>
+<p>I think so.</p>
+<p>Then I can go back here.</p>
+<p>Yes.</p>
+<p>Yeah.</p>
+<p>I think so.</p>
+<p>I think so.</p>
+<p>I think so.</p>
+<p>I think so.</p>
+<p>I think so.</p>
+<p>We do have two copies, because I have my own.</p>
+<p>Okay, cool.</p>
+<p>Just in case.</p>
+<p>Yeah.</p>
+<p>If we are wanting to see another one, I do have another one.</p>
+<p>Yeah.</p>
+<p>Thank you.</p>
+<p>In the session, we&#x27;re going to explore the responses to stress, overwhelm and other needs, so that&#x27;ll be explored within the content.</p>
+<p>And then in the activities, we need to focus on practical strategies for supporting the well-being, capacity and needs that you can pull.</p>
+<p>So the first two sessions, not sessions, sections, is sort of the foundational knowledge.</p>
+<p>And then the third one is looking at those practical strategies that parents can implement and use to support.</p>
+<p>So we are deciding what kinds of activities we can do to support this content.</p>
+<p>So we are deciding what kinds of activities we can do to support this content.</p>
+<p>So, yeah, we can, we have time to put in two discussion prompts or one long activity.</p>
+<p>So, yeah, two discussions and one long activity.</p>
+<p>So, yeah, we can, we have time to put in two discussion prompts or one long activity.</p>
+<p>So, yeah, so it&#x27;s thinking about, are we starting from, like, trying to modify the existing ones?</p>
+<p>Well, we do, we do, we do, we do have, so I can grab what we&#x27;ve had.</p>
+<p>Yeah.</p>
+<p>Yeah, that&#x27;s a session at the moment.</p>
+<p>Yeah.</p>
+<p>So, if the, if the, if what&#x27;s already in the session works well and people use it and they think it&#x27;s valuable, then it works well and we can keep it.</p>
+<p>And then, yeah, but if, if it&#x27;s something that, because I think you said earlier that you don&#x27;t spend a lot of time on, on this session, you sort of skip through a lot of stuff.</p>
+<p>So I think, I think it would be, yeah, so I think, well, I think it would be really helpful for you guys to, yeah, so, but it&#x27;s important to understand why you would skip through it.</p>
+<p>If, if that&#x27;s what you&#x27;re doing, do you know, is it because you feel like you don&#x27;t have time for it, or is there some sort of reason why you just skip it, or is it just hasn&#x27;t been...</p>
+<p>I guess we have to check with the participants, like, you&#x27;ve got to check in at the beginning of the session what participants, what challenges they are facing, and depending on...</p>
+<p>Yeah, the interest, the people in the group, then maybe we might have to make a clinical judgment, or, okay, we might skip this.</p>
+<p>What&#x27;s going to be useful for those who is here right now.</p>
+<p>Yeah, so, that&#x27;s how I would decide, but I guess we need to have something prepared, in case they are struggling in this area.</p>
+<p>I think this is a very popular topic, this one.</p>
+<p>I&#x27;ve attended a couple of workshops in the past, like Dr. Ross Green, the CPS model, and I think it really, I think it sort of reflects on the needs of understanding the unmet needs, as well as the fluctuating capacity.</p>
+<p>So, I think, yeah, it seems like that would end the one.</p>
+<p>Yeah, yeah.</p>
+<p>And so, we&#x27;ve also, I suppose we&#x27;ve got this activity, which is something a little awesome.</p>
+<p>Yeah.</p>
+<p>Um, and are you familiar with this theory activity, so that&#x27;s where people stand up and I think for, um, when a person talks through a scenario of what happened on a student&#x27;s morning.</p>
+<p>getting ready for school, um, and every time something from a story is said to a parent that it uses the spoon from a child, that they have to take away the spoon, and when they run out of spoon,</p>
+<p>and when they run out of spoon, it&#x27;s being protecting them, they have to sit down with it, and so it&#x27;s that recognition of the other take away, and then they need to take back the spoon in that routine, so it might mean that, okay, well, those small things took away the spoon from a child, but yeah, then there was something in the story that would come up with it.</p>
+<p>child gets their spoon back, so they get that experience of blood training capacity as it relates to their child.</p>
+<p>Yeah, and so they, yeah, so the activity is that, and then the reflection, discussion afterwards, so what sort of things and strategies do you guys already use in the room?</p>
+<p>I&#x27;m a big fan of the spoon one, I also like the fork one, so it&#x27;s, it&#x27;s a similar idea, um, so, uh, for those that know, and for those that don&#x27;t, spoon theory comes, it was someone who had a chronic illness,</p>
+<p>I&#x27;ve used it as a visual metaphor to describe, this is how much energy I have in the day, so every time I, to do something that might seem simple to someone else, like brush my teeth, that actually takes an amount of energy, and so the spoon is like a battery, or the amount of energy it takes, and so, the things that most people can do in a day, they don&#x27;t really think about the energy that it takes,</p>
+<p>but, oh my family needs it, oh my god, so, when we say using spoons, it means I&#x27;ve done a task that maybe other people wouldn&#x27;t think is difficult, or takes energy, or, but you lose those spoons, and so, at the end of the day,</p>
+<p>you start first, yes, like bucket theories, so, showing bucket theory in action, yes, the other thing that&#x27;s great about spoon theory is one is that it sterilizes it as something totally disconnected from behavior,</p>
+<p>yeah, so I&#x27;m not telling you, well, I&#x27;m telling you, I don&#x27;t have spoons, I don&#x27;t have spoons, I don&#x27;t have spoons, what are you talking about, he was being very liberal, and so he said, it feels more like it&#x27;s, it should be, every time I have to deal with something that dysregulates me,</p>
+<p>if I have, if, if there is a very loud, unexpected noise, that has an effect on me, and so it&#x27;s like being stuck with a fork, there&#x27;s only so many times you can be stuck with a fork, before you get very upset, so it&#x27;s, it&#x27;s just, it&#x27;s the same kind of visual metaphor, but different ways of thinking about what we do.</p>
+<p>Or like chopsticks, you know, you can&#x27;t pick anything, yes, if you can&#x27;t get the fruit in your mouth, you&#x27;re going to get upset.</p>
+<p>Yeah, but it&#x27;s also like as a modification of that activity as well, I don&#x27;t know how to work on a workshop level, it&#x27;s going to be a great resource to have for people, it&#x27;s a mapping, tracking machine, and so even if people understand spoon theory, and they can apply it to how, in the day of their child is experiencing, in the day, they&#x27;re open, still really hard on themselves, so that internalized ableism,</p>
+<p>So that internalized ableism of, oh, but I should be able to, because no one&#x27;s ever sat down and easily tracked it for them, but if you get some graphic paper, and you&#x27;re okay, so let&#x27;s say you start with 10, and look at your morning routine, and look at that decline, and then you&#x27;re trying to get in the car at that point, and so it&#x27;s that physical, if you just track a day with someone, using that sort of resource, and that, so that might be a particular project,</p>
+<p>That&#x27;s like noticing stage, isn&#x27;t it, from yesterday, awareness, and it gives an opportunity, when you look at your data down, and you see my child out of spoons before I get in the car, it means that you can stop as a parent, and go, actually, when we get in the car, we&#x27;re going to go, we&#x27;re going to regulate you to get the spoons back, so that the transition from the school, there&#x27;s not more spoons for it.</p>
+<p>or, the second you come too loaded, the mornings too right, I want to make sure I&#x27;ve had their lunch, and their school back, or I get them to do it before, if I&#x27;m hurrying out of the school, so that the student brain is not there, so it highlights the areas of the day, you know, that you can reflect and progress on, but by doing it on a graph, it just, it works great for teenagers, so it would be a really fantastic resource for that.</p>
+<p>And I think it&#x27;s a great resource for that secondary school context, but I don&#x27;t think it belongs in the workshop necessarily, because I think it would take too long, but I&#x27;d love to see it as a supplementary resource, so if we can have an activity in the workshop that explores spoons, and then that supplementary resource, or, hey there&#x27;s a brief, like 10 minute webinar on how to use the tracking sheet, do it with your teenagers given,</p>
+<p>you know, I don&#x27;t think it is a trick, but it&#x27;s what it does as well, is it validating the groundwork to do, if you&#x27;re doing it with them, to say, oh no wonder, what is it tricking, look at this, and you can see that structure, and it&#x27;s like, it&#x27;s one of the strategies that you already know, what else can we try, and it, so it brings that language, it brings those practical strategies,</p>
+<p>and it actually means, and it changes exactly that notice for parents, so it means, I think if we&#x27;re anchoring that workshop content, I think one of the anchors is, let&#x27;s create curiosity for our participants, and so having stuff on for their resources like this, you&#x27;re giving them a tool to be curious, as well, and so it&#x27;s not...</p>
+<p>and so it&#x27;s not...</p>
+<p>and so it&#x27;s not...</p>
+<p>rather than blaming themselves...</p>
+<p>rather than blaming themselves...</p>
+<p>and it&#x27;s actually, it&#x27;s just incredible, especially with teenagers, with that internalised ableism, to be able to sit there and go, oh, those things, and suddenly the way, and of them, I should be, they&#x27;re like, oh wonder, that&#x27;s why, look at it, I can see it...</p>
+<p>and it really, it really helps to give them the understanding of how it is for a dynamic disability, because a lot of that can come from, well, yesterday I could do this work task, yesterday I could do this and it was fine, but it&#x27;s not what it is, they haven&#x27;t looked at all of the spoons that they don&#x27;t have today that they did have yesterday.</p>
+<p>I love how you, uh, measure, um, all the time, uh, energy level, uh, rather than just one point, um, in fact.</p>
+<p>I would say also, so currently, we only do this in the two-a-day pericode, but whenever we do it, it&#x27;s always, if it&#x27;s set up well, it&#x27;s always so well-received, because the parents are able to take a step back and consider the day.</p>
+<p>They don&#x27;t want to take a step back, um, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back.</p>
+<p>They don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back.</p>
+<p>And all the rights models, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back, they don&#x27;t want to take a step back.</p>
+<p>That&#x27;s right, that&#x27;s right. For other families, they would be putting down their fingers because their child gets released.</p>
+<p>Yeah, but it gives them the tool to measure how big their wellbeing. And I bet, once you do this, parents will start realise, oh, I should look after myself, I should be more aware of my colleagues.</p>
+<p>That&#x27;s the thing, is that when these sessions aren&#x27;t well, it not only puts parents, they can accept that situation of my child having a hard time and they&#x27;re giving me a hard time, but also, it also gives them that sense of, I have springs too.</p>
+<p>Like this is a, you&#x27;ve had one spoon, one spoon, but we all have that fluctuation on that, so if you have both one spoon at the same time, not usually it would be better.</p>
+<p>Yes, you know, but it allows you to improve that sense of compassion and understanding.</p>
+<p>So, you know, I actually, I love behaviour versus judgement, I don&#x27;t know, but I don&#x27;t know, but I don&#x27;t think it needs to be a tool.</p>
+<p>So, yeah, yeah, yeah, yeah, I don&#x27;t know, but I don&#x27;t think it needs to be a tool.</p>
+<p>Yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah.</p>
+<p>So, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah.</p>
+<p>And you can, I think we can change the scenarios for the primary as a seminary.</p>
+<p>Yeah, yeah, yeah, yeah.</p>
+<p>And we could, that&#x27;s possible, like, we could, like, write that scenario now.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>We could do, like, like, we could do it verbally.</p>
+<p>I reckon, instead of it being on the table, it could just be a slide with the little, the things pop up and it&#x27;s like behavioural judgement.</p>
+<p>And then have the, like, just quickly, and then moving into the better, Jelena and Jelena.</p>
+<p>But I think you might have a great differentiator scenarios.</p>
+<p>Yeah.</p>
+<p>I think something that we were talking about when we were sort of setting up how we were going to do this activity, um, discussion.</p>
+<p>Discussion.</p>
+<p>Discussion.</p>
+<p>Yeah.</p>
+<p>We were looking at, we were looking at, um, at different activities.</p>
+<p>Like, thinking about the way the scenario and scenario is written for the parent shop, it only talks about what happens before the child gets to school.</p>
+<p>Which sort of means that school is left as this whole other, kind of, there.</p>
+<p>So, we were talking about, maybe it&#x27;s less important for the parents and parents, because they often have an understanding that their child might be having difficulty at school.</p>
+<p>But, whether we need to add to school or not, that&#x27;s the scenario.</p>
+<p>So, I work at school.</p>
+<p>So, I work at schools.</p>
+<p>After school.</p>
+<p>Okay.</p>
+<p>Because during that post-school depletion is often observed by parents.</p>
+<p>Some parents have this really understanding that that&#x27;s what it is.</p>
+<p>Other parents try and don&#x27;t.</p>
+<p>And we need to communicate with the school, because schools don&#x27;t know what happened before they come to school.</p>
+<p>And then, it can be the last straw.</p>
+<p>That&#x27;s right.</p>
+<p>That&#x27;s exactly right.</p>
+<p>Yes.</p>
+<p>And that&#x27;s the right.</p>
+<p>Because what follows your session is that we&#x27;re talking about.</p>
+<p>Yes.</p>
+<p>Yes.</p>
+<p>And so, that&#x27;s that word for people.</p>
+<p>How many times do that?</p>
+<p>No.</p>
+<p>I think people would like them and share them.</p>
+<p>So.</p>
+<p>Some teachers have like check-in, and they ask, when they come to school, are you happy? How do you feel?</p>
+<p>I&#x27;m happy, I&#x27;ve got the name, I&#x27;m very happy, I&#x27;m very happy, I&#x27;m very happy, I&#x27;m very happy, I&#x27;m very happy, I&#x27;m very happy. We have five different schools, and we have a lot of different schools, and teachers, and students, and that&#x27;s my main job.</p>
+<p>And I believe that that communication is so difficult. And so we have a spoon theory of this activity for parents, and we&#x27;ve got it in the profession, and imagine that communication being like, we&#x27;re down to three spoons.</p>
+<p>Yeah, I think that&#x27;d be great. Some students don&#x27;t make it to school either, but if they know, that&#x27;s what&#x27;s happening, oh, we ran out of spoons, so we couldn&#x27;t make it.</p>
+<p>But we&#x27;ll try another time, or what can school do to help them when they have no fear?</p>
+<p>Yes, and so that mapping, tracking, that&#x27;s really helpful. But essentially, when you start looking at a spoon definition over time, that&#x27;s what I would bring to school.</p>
+<p>I don&#x27;t think that&#x27;s what I would bring to school, but the fact is I&#x27;m actually, and I&#x27;m completely in the opposite of the class of 16, therefore I actually don&#x27;t have the resources to keep killing, and so it&#x27;s recognizing that I go here.</p>
+<p>Yes, this is important, yes, this is important.</p>
+<p>But I think if you pause the scenario at several points, and check in with your order, because that helps them with that expectation.</p>
+<p>And there&#x27;s like weekly schedules for the children, like over the field, and that&#x27;s why they couldn&#x27;t make it to the school, that&#x27;s why they are lying down on the floor at your office.</p>
+<p>I&#x27;m also thinking maybe we can get the parents to reflect on their routine as well, after work.</p>
+<p>You have all the meal prep, but you don&#x27;t feel like cooking, so you can always go and get a pizza, so it&#x27;s just matching.</p>
+<p>Yeah, what do we do?</p>
+<p>As adults, we&#x27;re able to have our decisions. Often our routine expectations on our children, they don&#x27;t necessarily put us into our values. But exactly, linking it to, like, we have that choice. What choice can we provide?</p>
+<p>I feel like, culturally, in Japan, especially, like, absentism and privilege, you know, going to school is a must. And we don&#x27;t have that concept. Like, even having a coffee drink, training, I always make sure, this is not Japan, this is Australia, you&#x27;re allowed to go out and get coffee.</p>
+<p>And I have to model it and then encourage them. Because there&#x27;s this cultural bias, bias, yeah, and habit.</p>
+<p>So this might be something that you have to do a similar, like, really explicit, explicit. But it&#x27;s new to us, new to the parents from, you know, it&#x27;s new to me.</p>
+<p>So it&#x27;s like, yeah, it&#x27;s an extra layer of expectations.</p>
+<p>Yeah, I mean, some of the cultural expectations can really contribute to people.</p>
+<p>It can&#x27;t be. If you don&#x27;t request anything to teachers, you should prepare if you&#x27;re in your mindset as well.</p>
+<p>And that is listed as one of the learning outcomes as well.</p>
+<p>It can be, it can happen in, like, individual families, I guess, because their parents were strict and that&#x27;s what they need, that&#x27;s what they need, that&#x27;s what they need.</p>
+<p>And I think I love Scrooge so much because while it is, it&#x27;s very helpful explaining what it&#x27;s like to be autistic.</p>
+<p>It&#x27;s not solely an autistic, like, it represents, like, because everyone has an energy level, whether you&#x27;re autistic, have chronic illness or not.</p>
+<p>It&#x27;s universal.</p>
+<p>And it just makes it more accessible way of understanding that your energy is not in it.</p>
+<p>And so I think especially, yeah, for parents, and that might be a way to address the cultural pressures is to let them know that this can apply for them too.</p>
+<p>It can be a tool that not only do they use to understand their children&#x27;s behaviours and where their children&#x27;s energy is,</p>
+<p>but on the nights that they come home and say, well, who&#x27;s going to cook this meal here?</p>
+<p>But I just, I don&#x27;t have the spoons.</p>
+<p>What&#x27;s a lower spoon cost thing that I can do that still gets my family fed?</p>
+<p>Fed.</p>
+<p>Yeah.</p>
+<p>So, yeah, it&#x27;s...</p>
+<p>I feel like we need to continue.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>I think so.</p>
+<p>Um, this is something that we trialled, um, we trialled in the professional learning,</p>
+<p>but then I did also do it with the parents and the parents.</p>
+<p>So, it&#x27;s an activity, um, designed by the neurodivergent scholars on the website.</p>
+<p>Um, and basically after explaining the story, um, and doing that activity,</p>
+<p>then we came back to this, um, school before.</p>
+<p>So, when we did it with teachers, they reflected on themselves,</p>
+<p>and kind of bringing it back to that kind of human experience.</p>
+<p>I think that&#x27;s really right.</p>
+<p>Yeah.</p>
+<p>So, they wrote down...</p>
+<p>And they, they loved it.</p>
+<p>The teachers loved it.</p>
+<p>Um, they wrote down how I&#x27;ve spent experience today,</p>
+<p>how I&#x27;ve gotten back experience today.</p>
+<p>Teachers are so low.</p>
+<p>Yeah.</p>
+<p>Yeah, yeah.</p>
+<p>Things I need to save for.</p>
+<p>Things I spent the last time.</p>
+<p>And ideas I have for getting back to the students today.</p>
+<p>Um, when I did it with the parents, well, we did it actually later.</p>
+<p>So, we did the school theory activity earlier in the day.</p>
+<p>And that&#x27;s awesome.</p>
+<p>And then we did this more working together.</p>
+<p>So, let me look at myself.</p>
+<p>Yeah.</p>
+<p>Instead of the...</p>
+<p>Yeah, just...</p>
+<p>Things, yeah.</p>
+<p>True self-care is not a bubble bath.</p>
+<p>Yes, yes.</p>
+<p>True self-care is having capacity at the end of the show.</p>
+<p>Exactly.</p>
+<p>So, we all kind of did this instead of doing that.</p>
+<p>Anyway, that&#x27;s just another, I guess, possibility.</p>
+<p>You can also make a difference.</p>
+<p>Yeah, yeah, yeah.</p>
+<p>Yeah.</p>
+<p>So, we all kind of did this instead of doing that.</p>
+<p>Anyway, that&#x27;s just another, I guess, possibility.</p>
+<p>You can also make a difference in the end of the show.</p>
+<p>Right.</p>
+<p>That&#x27;s the thing.</p>
+<p>Yeah, yeah.</p>
+<p>Yeah.</p>
+<p>A supplementary...</p>
+<p>A supplementary?</p>
+<p>Is that what you&#x27;re saying?</p>
+<p>Yeah, yeah.</p>
+<p>Or, like, the activity and then that&#x27;s something that they can then take.</p>
+<p>I would.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>A supplementary activity.</p>
+<p>Yeah.</p>
+<p>Is that what you&#x27;re saying?</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Or, like, the activity and then that&#x27;s something that they can then take.</p>
+<p>Hard work.</p>
+<p>Yeah.</p>
+<p>And work through for themselves.</p>
+<p>Yeah.</p>
+<p>And work through for themselves.</p>
+<p>Or if they have capacity, yeah.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Or it could be one of those, yeah.</p>
+<p>Just like, there&#x27;s an outlander.</p>
+<p>Yeah.</p>
+<p>All the things that...</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>We could just do that.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>That we keep...</p>
+<p>That it can be a mystery.</p>
+<p>Yeah.</p>
+<p>Sorry.</p>
+<p>And then having a...</p>
+<p>Would you call that work for bondage?</p>
+<p>It&#x27;s in the session.</p>
+<p>It&#x27;s in the session.</p>
+<p>Yeah.</p>
+<p>Because we&#x27;ve both.</p>
+<p>Yeah.</p>
+<p>Okay, yeah.</p>
+<p>There&#x27;s work with tools and then there&#x27;s work with resources.</p>
+<p>Oh!</p>
+<p>So, I was trying to differentiate.</p>
+<p>I don&#x27;t really know.</p>
+<p>That&#x27;s what I was trying to differentiate.</p>
+<p>Yeah.</p>
+<p>Fair enough.</p>
+<p>I think, judging by the tools, the resources that they have listed, so that&#x27;s available supports</p>
+<p>and services, the National Autism Strategy, links to mental health supports.</p>
+<p>Yeah.</p>
+<p>I&#x27;d say it&#x27;s in that sort of thing.</p>
+<p>Yeah.</p>
+<p>I would&#x27;ve been thinking this is what I want to do.</p>
+<p>Yeah.</p>
+<p>And then the resources are more supports and external measures and...</p>
+<p>Yeah.</p>
+<p>So, I guess the question is, would we want all this to be our, like, one and three?</p>
+<p>One and three.</p>
+<p>That then perhaps we could extend it into the fact of the practical strategy is hard.</p>
+<p>I think so.</p>
+<p>Yeah.</p>
+<p>But I do think that we don&#x27;t want to lose that and I would love to see that integrated into</p>
+<p>the actual power of life as a quick, like, a two-minute activity on the slide.</p>
+<p>Yeah.</p>
+<p>Because I think this sets it up to shift perspective.</p>
+<p>And that is part of this session, isn&#x27;t it?</p>
+<p>It&#x27;s about, yeah, encouraging curiosity over judgment.</p>
+<p>Yeah.</p>
+<p>So, I think it&#x27;ll just be a slide that have words pop up and disappear, sort of thing.</p>
+<p>Yeah.</p>
+<p>Instead of...</p>
+<p>Because as a table activity, it takes too long.</p>
+<p>But I think so many light bulbs happen with that.</p>
+<p>Particularly with listening.</p>
+<p>Yeah.</p>
+<p>Not listening.</p>
+<p>Yeah.</p>
+<p>We did talk about whether we could re-work this activity for a different session.</p>
+<p>I don&#x27;t know.</p>
+<p>For communication.</p>
+<p>I don&#x27;t know.</p>
+<p>We were just...</p>
+<p>Other ways to do it.</p>
+<p>Oh, my God.</p>
+<p>But yeah, I like your idea about that.</p>
+<p>Maybe even re-working some of the examples.</p>
+<p>Yeah.</p>
+<p>The examples that I&#x27;d like to sort of maintain.</p>
+<p>Yeah.</p>
+<p>But brief.</p>
+<p>Um...</p>
+<p>Yeah.</p>
+<p>Do you think that would be a possibility?</p>
+<p>Oh.</p>
+<p>Of, like, integrating it into the PowerPoint.</p>
+<p>Yeah.</p>
+<p>As content instead.</p>
+<p>Yeah.</p>
+<p>If you would have said that it&#x27;s a light bulb moment.</p>
+<p>It really is.</p>
+<p>Yeah.</p>
+<p>It&#x27;s worth making the note.</p>
+<p>Yeah.</p>
+<p>We&#x27;re not gonna...</p>
+<p>Yeah.</p>
+<p>We&#x27;re not gonna dive into the content and hearing that.</p>
+<p>Yeah.</p>
+<p>But it is an activity and that&#x27;s what we&#x27;re looking at.</p>
+<p>Yeah.</p>
+<p>If the note is...</p>
+<p>If the note is...</p>
+<p>Like, make sure the note just says, like, as a two minute, like, this is a quick thing</p>
+<p>to set it up.</p>
+<p>Um, and yeah, just keep the note in there that, yeah, it is literally a light bulb for a lot</p>
+<p>of people.</p>
+<p>Yeah.</p>
+<p>It&#x27;s so serious.</p>
+<p>Is this, like, different from the audience?</p>
+<p>This is, um, for session one.</p>
+<p>Don&#x27;t worry about that.</p>
+<p>Oh.</p>
+<p>Not the one I did.</p>
+<p>Oh, right.</p>
+<p>We&#x27;re doing session two.</p>
+<p>It is confusing.</p>
+<p>Yes.</p>
+<p>It is confusing.</p>
+<p>Okay.</p>
+<p>So it sounds like...</p>
+<p>Is this different? This is for session one. Don&#x27;t worry about that. We&#x27;re doing session two. It is confusing. Yes, it is confusing. Okay, so it sounds like we&#x27;re in agreement that spoon theory should stay. It belongs in this session. So perhaps we could spend some time workshopping that activity and coming up with a</p>
+<p>different scenario. Yeah, especially when you&#x27;re saying differentiator. Yes. That&#x27;s the one I&#x27;m trying to pronounce. Between if it&#x27;s a different scenario. Yes. Perfect. Can I clarify? When we&#x27;re doing a one-day parent-career, is it like people only register if it&#x27;s a primary parent-career? Are we actually, whoever registers registers and then we&#x27;re splitting to the group?</p>
+<p>That&#x27;s a good question. I think the intention is that we&#x27;ll run a primary one and advertise it as a primary one. Yeah. And we&#x27;ll run a secondary one and advertise it as a secondary one. Okay. How it ends up working out in practice is a whole other story, but we&#x27;re designing it for that. Yeah. Are we going to have to worry about the transaction? No, that&#x27;s in another session. Yep. Good question though. Yeah. It is in the folder.</p>
+<p>Okay. So should we have a go at writing a scenario? I can pull up the, um, I can pull up the existing ones. And the template. Yep. Um, who&#x27;s the other group that&#x27;s working?</p>
+<p>Yeah. I&#x27;ll ask them what they&#x27;re, I&#x27;ll ask them what they&#x27;re, I&#x27;ll ask them what they&#x27;re planning to do.</p>
+<p>I&#x27;ll ask them what they&#x27;re planning to do. Yeah. Are they doing session tours as well?</p>
+<p>Um, cause if they&#x27;re, um, similar group and whether they&#x27;re, whether they&#x27;re, whether they&#x27;re planning to do whatever they&#x27;re planning to do. Yeah.</p>
+<p>They&#x27;ll ask them what they&#x27;re planning to do. Yeah.</p>
+<p>I&#x27;ll ask them what they&#x27;re planning to do. Yeah.</p>
+<p>I&#x27;ll ask them what they&#x27;re planning to do. Yeah.</p>
+<p>Are they doing session tours as well?</p>
+<p>Cause if they&#x27;re, um, similar group and whether they&#x27;re planning to do whatever they&#x27;re planning to do.</p>
+<p>Yeah.</p>
+<p>Depends on, like, whatever they&#x27;re planning to do.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Depends on, like, whatever they&#x27;re planning to do.</p>
+<p>Yep.</p>
+<p>Depends on, like, whatever they&#x27;re planning to do.</p>
+<p>Yeah.</p>
+<p>Yeah.</p>
+<p>Yes, so that&#x27;s our goal is to fill this out.</p>
+<p>So this is the template for the activity.</p>
+<p>So out of this, are we working on this?</p>
+<p>Yes.</p>
+<p>This one, right?</p>
+<p>Yes.</p>
+<p>Oh.</p>
+<p>Oh, there&#x27;s another page here?</p>
+<p>No, no, it&#x27;s...</p>
+<p>Oh, it&#x27;s the same.</p>
+<p>It&#x27;s the same.</p>
+<p>Yeah, it&#x27;s the same page.</p>
+<p>Can I add a column?</p>
+<p>Absolutely.</p>
+<p>I feel like any activity we should be taking into those other schools.</p>
+<p>Do you want to come over to the website?</p>
+<p>Yeah.</p>
+<p>Do you want to come over to the website?</p>
+<p>Yeah.</p>
+<p>I would actually love to hear.</p>
+<p>It does say it&#x27;s in card.</p>
+<p>Yeah, yeah.</p>
+<p>Are they recording?</p>
+<p>I would say so.</p>
+<p>Yeah.</p>
+</details>
+<footer>Positive Partnerships co-design recordings · transcribed with Whisper, summarised with Claude ·
+names and details may contain transcription errors — check against the full transcript before quoting anyone.</footer>
+</main>
+</body>
+</html>
